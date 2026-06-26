@@ -1,0 +1,13 @@
+-- This is a REFERENCE file, not meant to be run as-is — it has a
+-- placeholder email. See DEPLOY.md "Make yourself an admin" section for
+-- the exact one-time steps to run this safely from the Supabase dashboard.
+--
+-- Run this in Supabase SQL Editor AFTER you've created your admin user
+-- account (Authentication -> Users -> Add user), replacing the email below
+-- with the real one you used:
+
+-- insert into public.user_roles (user_id, role)
+-- select id, 'admin'
+-- from auth.users
+-- where email = 'YOUR_ADMIN_EMAIL_HERE'
+-- on conflict (user_id, role) do nothing;
